@@ -5,6 +5,11 @@ A full‑stack finance tracking application deployed on AWS using Docker, ECS (F
 The app allows users to add and view expenses, with all data stored in a managed database, and includes monitoring, logging, and self‑healing capabilities.
 
 <p align="center">
+  <img src="https://github.com/Jayanidu-Abeysinghe/Finance-tracker-deployed-on-AWS-ECS-ECR-RDS-CLOUDWATCH/blob/main/images/diagram.png" width="700"><br><br>
+  <em>Architecture Diagram</em>
+</p>
+
+<p align="center">
   <img src="https://github.com/Jayanidu-Abeysinghe/Finance-tracker-deployed-on-AWS-ECS-ECR-RDS-CLOUDWATCH/blob/main/images/1.png" width="700"><br><br>
   <em>Finance Tracker UI running on ECS with public IP</em>
 </p>
